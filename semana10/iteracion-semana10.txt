@@ -1,0 +1,14 @@
+¿Qué 2 tareas del backlog harías primero?
+
+•Como coordinador quiero asignar un responsable a cada incidencia para facilitar el seguimiento.
+•Como miembro del equipo quiero actualizar el estado de un reporte para informar el progreso.
+
+¿Por qué son las más importantes?
+
+Porque permiten organizar el trabajo desde el inicio, asignando quién atenderá cada incidencia y manteniendo actualizado su estado. Esto facilita el seguimiento y mejora la coordinación antes de informar a los ciudadanos.
+
+¿Qué significa para ti que una tarea esté “terminada”?
+
+• La funcionalidad cumple con el objetivo esperado.
+• Fue probada y funciona correctamente sin errores.
+• Quedó registrada y documentada en Git.

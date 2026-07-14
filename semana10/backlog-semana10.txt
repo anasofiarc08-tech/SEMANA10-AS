@@ -1,0 +1,10 @@
+Como ciudadano quiero consultar el estado de mi reporte para conocer su avance.
+Como coordinador quiero asignar un responsable a cada incidencia para facilitar el seguimiento.
+Como miembro del equipo quiero actualizar el estado de un reporte para informar el progreso.
+Como ciudadano quiero recibir una notificación cuando mi reporte sea atendido.
+
+MAYOR PRIORIDAD 
+1. Como coordinador quiero asignar un responsable a cada incidencia para facilitar el seguimiento.
+2. Como miembro del equipo quiero actualizar el estado de un reporte para informar el progreso.
+3. Como ciudadano quiero consultar el estado de mi reporte para conocer su avance.
+4. Como ciudadano quiero recibir una notificación cuando mi reporte sea atendido.

@@ -1,0 +1,11 @@
+Evento:
+Un miembro del equipo actualiza el estado de un reporte a "Resuelto".
+
+Acción:
+n8n detecta el cambio y envía automáticamente una notificación por Telegram al grupo de coordinación.
+
+Mensaje que se enviaría a Telegram:
+"El reporte #245 fue marcado como resuelto. Verifique el cierre del caso en la plataforma."
+
+Información que no debe enviarse por seguridad:
+Nombres completos de los ciudadanos, números de identificación, direcciones, teléfonos, correos electrónicos, contraseñas ni ningún otro dato personal o sensible.
